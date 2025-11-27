@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/startuplistener/AppStartupListener.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/welcomepages/styles/welcome_admin.css</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/loginregister/LoginServlet.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/mainpages/seeall.jsp</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/welcomepages/welcome_admin.jsp</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/user_functions/ReturnServlet.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/loginregisterpage/login.jsp</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/user_functions/BorrowServlet.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/errorpages/error.jsp</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/welcomepages/styles/welcome_user.css</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/mainpages/librarypage.jsp</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/loginregister/LogoutServlet.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/classes/Category.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/src/java/classes/BorrowReturnManager.java</file>
+            <file>file:/C:/Users/Norie/Documents/NetBeansProjects/LibManagement_proj/web/welcomepages/welcome_guest.jsp</file>
+        </group>
+    </open-files>
+</project-private>
